@@ -7,7 +7,7 @@ spring:
 
   # ── Database ──────────────────────────────────────────
   datasource:
-    url: jdbc:postgresql://localhost:5432/dociq?currentSchema=public
+    url: jdbc:postgresql://localhost:5433/dociq?currentSchema=public
     username: postgres
     password: PostGre73@1
     driver-class-name: org.postgresql.Driver
